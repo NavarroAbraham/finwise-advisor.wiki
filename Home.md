@@ -12,6 +12,14 @@ FinWise – Software Requirements Specification (SRS)
 FinWise is a stand-alone web application that aggregates and analyzes personal financial data from multiple external banking APIs (via OFX-2.2).
 The system is browser-based; no native mobile app is required, but push notifications are delivered through Progressive Web App (PWA) technology.
 
+┌─────────────┐        HTTPS/OFX-2.2        ┌─────────────┐
+│  FinWise    │  ◄──────────────────────────► │  Bank APIs  │
+│   Web App   │                                └─────────────┘
+│             │        JSON/REST
+│             │  ◄──────────────────────────► │Account-data │
+│             │                                │  service    │
+└─────────────┘                                └─────────────┘
+
 | Interface                     | Description                                                  |
 | ----------------------------- | ------------------------------------------------------------ |
 | **System interfaces**         | REST endpoints exposed by the backend (FastAPI).             |
