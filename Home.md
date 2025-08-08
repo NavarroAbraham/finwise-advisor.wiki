@@ -42,5 +42,3 @@ System context diagram
 | Young professionals     | 25-35 | Medium     | “I don’t know where my money goes.”                      |
 | Young couples           | 25-35 | Medium     | “We want to save but always fall short.”                 |
 | Freelancers / creatives | 22-40 | High       | “Investing scares me; I need guidance without judgment.” |
-
-Accessibility: WCAG 2.1 AA compliant; supports screen readers and keyboard navigation.
