@@ -61,6 +61,7 @@ System context diagram
 
 3. Specific requirements
 3.1 Functional requirements
+
 | ID       | Requirement                                                                                |
 | -------- | ------------------------------------------------------------------------------------------ |
 | **FR01** | The system SHALL allow a user to register with email & password.                           |
