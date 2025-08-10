@@ -60,6 +60,7 @@ System context diagram
     WCAG 2.1 – Web Content Accessibility Guidelines.
 
 3. Specific requirements
+
 3.1 Functional requirements
 
 | ID       | Requirement                                                                                |
