@@ -16,6 +16,9 @@ The system is browser-based; no native mobile app is required, but push notifica
 
 System context diagram
 
+<img width="2660" height="2328" alt="image" src="https://github.com/user-attachments/assets/20ae4781-03e7-4207-b912-4d103d8686b7" />
+
+
 | Interface                     | Description                                                  |
 | ----------------------------- | ------------------------------------------------------------ |
 | **System interfaces**         | REST endpoints exposed by the backend (FastAPI).             |
