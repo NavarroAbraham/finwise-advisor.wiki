@@ -24,10 +24,10 @@ System context diagram
 | **System interfaces**         | REST endpoints exposed by the backend (FastAPI).             |
 | **User interfaces**           | Responsive web UI (React + PWA).                             |
 | **Hardware interfaces**       | Standard x86-64 server (Linux) or Windows server.            |
-| **Software interfaces**       | Python 3.11, Node 20+, PostgreSQL 15, Redis (caching).       |
+| **Software interfaces**       | Python 3.11, Django, PostgreSQL 15, Redis (caching).         |
 | **Communications interfaces** | HTTPS (TLS 1.3), Web Push protocol for notifications.        |
 | **Memory**                    | Minimum 2 GB RAM per container; auto-scale in K8s.           |
-| **Operations**                | Docker containers orchestrated via GitHub Actions → AWS ECS. |
+| **Operations**                | Django framework                                             |
 | **Site adaptation**           | Environment variables for bank endpoints & SMTP settings.    |
 
 1.2 Product functions
@@ -51,7 +51,7 @@ System context diagram
 1.4 Limitations
 
     Regulatory policies: PCI-DSS for card data, GDPR for EU users.
-    Hardware limitations: 2 vCPU / 2 GB RAM baseline per container.
+    Hardware limitations: 2 vCPU / 2 GB RAM baseline per .
     Interfaces: Only banks exposing OFX-2.2 or PSD2-compliant APIs.
     Audit functions: All transactions immutable after 24 h.
     Security: All data encrypted at rest (AES-256) and in transit (TLS 1.3).
