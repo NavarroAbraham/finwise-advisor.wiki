@@ -4,7 +4,7 @@ Diagrama de Despliegue
 
 Diagrama de Componentes
 
-<img width="451" height="248" alt="comp9-2063444312" src="https://github.com/user-attachments/assets/ee688f9b-d718-4795-b28b-6c4de472a798" />
+<img width="1000" height="707" alt="canvas4" src="https://github.com/user-attachments/assets/e38a2075-df7c-43c8-ad3a-f49c3ab8300f" />
 
 Modelo de Datos
 
